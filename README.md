@@ -14,3 +14,8 @@ npm install
 npm run dev
 ```
 需要注意node版本>=20.9.0
+
+## 项目截图
+![运行效果](https://github.com/moyuc1966/gomoku_3d/blob/main/image_github/index.png)
+
+![获胜效果](https://github.com/moyuc1966/gomoku_3d/blob/main/image_github/over.png)
